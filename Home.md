@@ -1,2 +1,36 @@
-Welcome to the Swalkit wiki!
+# Welcome to the Swalkit wiki!
 
+
+***
+
+# Design of the SWALKIT
+The design of the SWALKIT consists of four different parts: electronic design, mechanical design, feedback design and the design of the control application.
+
+## General overview
+The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fab labs.
+Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. All the software components are provided on an open-source platform. The system housings are 3D-printed with flexible fit so that they can be adapted to other walker model form factors.
+This wiki should help you build your own SWALKIT.
+
+## Electronic design
+
+![schema_swalkit](https://user-images.githubusercontent.com/100538879/157472218-45b35b8d-03a1-429e-9b67-21b41e2a2bb2.jpg)
+
+As main component a M5Stack Core Gray powered by an ESP32 microcontroler was used as it already provides useful basic functionalities such as an LCD display and buttons to allow basic user interactions without any soldering. A power bank is used as power source and a switch gives the ability to turn the system on and off. Moreover the system enters deep sleep mode if no activity is detected by the M5Stack Core embedded accelerometer. The Core communicates with the sensors using an I2C connection. An I2C-Hub is used in order to communicate with several sensors.
+Infrared time of flight distance sensors VL53L0X manufactured by STMicroelectronics were chosen for their high measurement accuracy despite their small footprint and low power consumption. The vibration motors are driven from general purpose output pins, connected through an audio amplifier. As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to connect and provides a potentiometer to fine tune the intensity of the vibrations.
+
+
+## Mechanical design
+The mechanical designs are based on the measurements of the walker. 3D printing models are provided to ensure quick and cost-effective reproduction of the housings by any 3D-printer.
+
+
+## Haptic feedback design
+We chose haptic feedback over the use of audio feedback as it requires less cognitive load \cite{kerdegari2016head}\cite{martinez2014cognitive}. In fact, audio feedback is not a sustainable form of feedback as it is not applicable in a noisy environment and it can overload the cognitive capacities because the user has to distinguish the sound feedback of the device and the other sounds (solicitations from other people, ambient sound, etc).
+We used Linear Resonant Actuator (LRA) from foster to generate haptic feedback.
+Frequencies and patterns can be configured thanks to an Android smartphone application. We continued the user-centered approach throughout the design process by regularly testing successive prototypes with end-users. 
+
+The M5Stack Core code has two main tasks: reading and interpreting the sensor values to provide the feedback and enabling a Bluetooth connection with the App to modify the system settings. The sensor values are constantly read by the system.% and stored in a vector.
+Based on these values and given thresholds saved on an SD-card, feedback is provided in the form of different vibration frequencies and pulsing. Four critical distance thresholds are stored in each profile: far, near and danger on each side as well as a critical threshold for frontal danger. Once the sensor measurements fall below one of these critical values the corresponding frequency and pulse length are activated indicating the rough distance and direction on the obstacle. In the case of a frontal danger the frontal settings are prioritised to make both sides vibrate. In any other case the side closer to the obstacle vibrates.
+To keep a low power consumption, the accelerometer embedded in the M5stack Core is used to detect inactivity. In this case,  haptic feedback is switched off and the M5Stack Core enters deep sleep.
+
+## Application design
+An intuitive and easy to use Android application allows the user to overview and change the settings of profiles saved on the M5Stack core. In the application several profiles can be stored to make switching to a new profile fast and easy. A table provides an overview over critical distance thresholds as well as their corresponding frequencies and pulses and allows to modify them. Additionally the application displays a diagram illustrating the current sensor values to simplify diagnoses in the case of malfunctioning. Three languages are available : English, French and German.
