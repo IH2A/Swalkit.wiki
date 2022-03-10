@@ -7,7 +7,7 @@ The design of the SWALKIT consists of three different parts: electronic design, 
 
 ## General overview 
 
-The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fab labs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. All the software components are provided on the [repository](../../tree/master). 
+The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fab labs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. All the software components are provided on the [repository](../tree/master). 
 
 
 The system housings are 3D-printed with flexible fit so that they can be adapted to other walker model form factors.
