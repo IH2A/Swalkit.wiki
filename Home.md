@@ -9,10 +9,7 @@ The design of the SWALKIT consists of three different parts: electronic design, 
 
 The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fab labs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. All the software components are provided on the [repository](../tree/master). 
 
-
-The system housings are 3D-printed with flexible fit so that they can be adapted to other walker model form factors.
 This wiki should help you build your own SWALKIT. You can contribute to the project [here](https://github.com/IH2A/Swalkit/wiki/Developpers).
-
 
 ## Electronic design
 
@@ -25,6 +22,9 @@ Infrared time of flight distance sensors VL53L0X manufactured by STMicroelectron
 
 
 ## Mechanical design
+
+
+The system housings are 3D-printed with flexible fit so that they can be adapted to other walker model form factors.
 The mechanical designs are based on the measurements of the walker. 3D printing models are provided to ensure quick and cost-effective reproduction of the housings by any 3D-printer.
 
 ### Printing the 3D-objects
