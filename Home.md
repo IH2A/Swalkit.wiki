@@ -1,6 +1,5 @@
 # Welcome to the Swalkit wiki!
 
-
 ***
 
 # Design of the SWALKIT
