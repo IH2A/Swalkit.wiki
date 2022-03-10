@@ -17,7 +17,7 @@ This wiki should help you build your own SWALKIT. You can contribute to the proj
 As main component a M5Stack Core Gray powered by an ESP32 microcontroler was used as it already provides useful basic functionalities such as an LCD display and buttons to allow basic user interactions without any soldering. A power bank is used as power source and a switch gives the ability to turn the system on and off. Moreover the system enters deep sleep mode if no activity is detected by the M5Stack Core embedded accelerometer. The Core communicates with the sensors using an I2C connection. An I2C-Hub is used in order to communicate with several sensors.
 Infrared time of flight distance sensors VL53L0X manufactured by STMicroelectronics were chosen for their high measurement accuracy despite their small footprint and low power consumption. The vibration motors are driven from general purpose output pins, connected through an audio amplifier. As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to connect and provides a potentiometer to fine tune the intensity of the vibrations.
 
-[**Building instructions**](https://github.com/IH2A/Swalkit/wiki/Electronics)
+[**Building instructions**](https://github.com/IH2A/Swalkit/wiki/Electronic)
 
 
 ## Mechanical design
