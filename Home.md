@@ -13,7 +13,9 @@ For a standard installation, all the software components are provided on the [re
 
 This wiki should help you build your own SWALKIT. You can contribute to the project [here](https://github.com/IH2A/Swalkit/wiki/Developpers).
 
-* Swalkit standard: based on the initial prototype. Provides more functionnalities (LCD, for development. Require more 
+### Swalkit versions
+We provide instructions for two versions:
+* Swalkit standard: based on the initial prototype. Provides more functionnalities (LCD, general purpose I/O...), ideal for development. Require more 
 * Swalkit lite: Adapted to a 
 
 ## Table of content
