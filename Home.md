@@ -7,18 +7,74 @@ The design of the SWALKIT consists of three different parts: electronic design, 
 
 ## General overview 
 
-The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fab labs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. All the software components are provided on the [repository](../tree/master). 
+The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fab labs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. 
+
+For a standard installation, all the software components are provided on the [repository](../tree/master/Installation). 
 
 This wiki should help you build your own SWALKIT. You can contribute to the project [here](https://github.com/IH2A/Swalkit/wiki/Developpers).
 
+* Swalkit standard: based on the initial prototype. Provides more functionnalities (LCD, for development. Require more 
+* Swalkit lite: Adapted to a 
+
+## Table of content
+- [Welcome to the Swalkit wiki!](#welcome-to-the-swalkit-wiki-)
+- [The SWALKIT](#the-swalkit)
+  * [General overview](#general-overview)
+  * [Table of content](#table-of-content)
+  * [Electronic design](#electronic-design)
+  * [Mechanical design](#mechanical-design)
+    + [Printing the 3D-objects](#printing-the-3d-objects)
+    + [Assembly](#assembly)
+  * [Haptic feedback design](#haptic-feedback-design)
+    + [Loading the program to the M5Stacks](#loading-the-program-to-the-m5stacks)
+  * [Android application](#android-application)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Electronic design
+
+### Standard Kit
+
+The standard kit is
 
 ![schema_swalkit](https://user-images.githubusercontent.com/100538879/157472218-45b35b8d-03a1-429e-9b67-21b41e2a2bb2.jpg)
 
-As main component a M5Stack Core Gray powered by an ESP32 microcontroler was used as it already provides useful basic functionalities such as an LCD display and buttons to allow basic user interactions without any soldering. A power bank is used as power source and a switch gives the ability to turn the system on and off. Moreover the system enters deep sleep mode if no activity is detected by the M5Stack Core embedded accelerometer. The Core communicates with the sensors using an I2C connection. An I2C-Hub is used in order to communicate with several sensors.
+
+As main component a M5Stack Core Gray powered by an ESP32 microcontroler was used as it already provides useful basic functionalities such as an LCD display and buttons to allow basic user interactions without any soldering. 
+
+A power bank is used as power source and a switch gives the ability to turn the system on and off. Moreover the system enters deep sleep mode if no activity is detected by the M5Stack Core embedded accelerometer. The Core communicates with the sensors using an I2C connection. An I2C-Hub is used in order to communicate with several sensors.
 Infrared time of flight distance sensors VL53L0X manufactured by STMicroelectronics were chosen for their high measurement accuracy despite their small footprint and low power consumption. The vibration motors are driven from general purpose output pins, connected through an audio amplifier. As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to connect and provides a potentiometer to fine tune the intensity of the vibrations.
 
-[**Building instructions**](https://github.com/IH2A/Swalkit/wiki/Electronic)
+### Lite kit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Mechanical design
