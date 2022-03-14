@@ -36,10 +36,11 @@ We provide instructions for two versions:
     + [Printing the 3D-objects](#printing-the-3d-objects)
     + [Assembly](#assembly-1)
   * [Haptic feedback design](#haptic-feedback-design)
-    + [Loading the program to the M5Stacks](#loading-the-program-to-the-m5stacks)
+    + [Loading the program to the M5Stacks (a corriger)](#loading-the-program-to-the-m5stacks--a-corriger-)
   * [Android application](#android-application)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 ## Electronic design
