@@ -1,22 +1,22 @@
-# Welcome to the Swalkit wiki!
+# Welcome to the Swalkit wiki! This page will help you build and install your SWALKIT.
 
 ***
 
 # The SWALKIT
-The design of the SWALKIT consists of three different parts: electronic design, mechanical design,and the android application.
+The design of the SWALKIT consists of three different parts: electronic design, mechanical design, and the android application.
 
 ## General overview 
 
-The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fab labs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. 
+The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fablabs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. 
 
 For a standard installation, all the software components are provided on the [repository](../tree/master/Installation). 
 
-This wiki should help you build your own SWALKIT. You can contribute to the project [here](https://github.com/IH2A/Swalkit/wiki/Developpers).
+This wiki should help you build your own SWALKIT. You can also contribute to the project [here](https://github.com/IH2A/Swalkit/wiki/Developpers).
 
 ### Swalkit versions
 We provide instructions for two versions:
-* Swalkit standard: based on the initial prototype. Provides more functionnalities (LCD, general purpose I/O...), ideal for development. Require more 
-* Swalkit lite: Adapted to a 
+* **Swalkit standard**: based on the initial prototype. Provides more functionnalities (LCD, general purpose I/O...), ideal for development. Require more soldering. 
+* **Swalkit lite**: This kit was thought to be small and easy to build. It is ideal for users who only plan to build their kit without developping on it.
 
 ## Table of content
 - [Welcome to the Swalkit wiki!](#welcome-to-the-swalkit-wiki-)
@@ -37,19 +37,54 @@ We provide instructions for two versions:
 
 ### Standard Kit
 
-The standard kit is
+The standard kit was the first designed kit. As main component a M5Stack Core Gray powered by an ESP32 microcontroler was used as it already provides useful basic functionalities such as an LCD display and buttons to allow basic user interactions without any soldering. 
 
 ![schema_swalkit](https://user-images.githubusercontent.com/100538879/157472218-45b35b8d-03a1-429e-9b67-21b41e2a2bb2.jpg)
 
+A power bank is used as power source and an optional switch can gives the ability to turn the system on and off without the need of disconnecting the battery. 
+Moreover the system enters deep sleep mode if no activity is detected by the M5Stack Core embedded accelerometer. 
+The Core communicates with the sensors using an I2C connection. 
+Two I2C-Hub are used in order to communicate with several sensors.
+Infrared time of flight distance sensors VL53L0X manufactured by STMicroelectronics were chosen for their high measurement accuracy despite their small footprint and low power consumption. 
+The vibration motors are driven from general purpose output pins, connected through an audio amplifier. 
+As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to connect and provides a potentiometer to fine tune the intensity of the vibrations.
 
-As main component a M5Stack Core Gray powered by an ESP32 microcontroler was used as it already provides useful basic functionalities such as an LCD display and buttons to allow basic user interactions without any soldering. 
 
-A power bank is used as power source and a switch gives the ability to turn the system on and off. Moreover the system enters deep sleep mode if no activity is detected by the M5Stack Core embedded accelerometer. The Core communicates with the sensors using an I2C connection. An I2C-Hub is used in order to communicate with several sensors.
-Infrared time of flight distance sensors VL53L0X manufactured by STMicroelectronics were chosen for their high measurement accuracy despite their small footprint and low power consumption. The vibration motors are driven from general purpose output pins, connected through an audio amplifier. As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to connect and provides a potentiometer to fine tune the intensity of the vibrations.
+#### Build:
+
+To build your swalkit, you will need to purchase:
+* A [M5stack gray]() with an integrated inertial unit
+* A M5Stack [proto board]()
+* Prototyping cables
+* A high capacity powerbank (recommended: 10000 mAh for several days without charging, [link to example]())
+* A USB-C cable for charging and Core programming
+* An audio amplifier [GF1002]()
+* Two vibration motors [LMA]() and two wires cables that goes with it
+* 8 sensors [VL53L0X]() with grove connectors
+* 8 [short Grove cables]() and 2 [long Grove cables]()
+* 2 [I2C hubs]()
+* Strong glue (super glue, epoxy...)
+* M3 screws and bolt
+* M5 screws
+* (optionnal) on/off switch and a red led
+* (optionnal) Cable organiser
+
+Also you will need some tools:
+* A computer (no particular requirements)
+* A 3D printer
+* A soldering station
+* Screwdivers
+
+##### Soldering tasks
+
+In order to build a standard kit, you will need to solder some parts.
+
+First the two motors, if you purchased some without cables, require to be soldered with a 1-meter long cable.
+Then, get to the I2C hubs. If you look directly on the board, you can see that the I2C address can be selected by a smal soldering bit on the board.
+Solder the first bit on one of the two hubs so that thay have differents I2C addresses.
+Finally, get to the proto board. You solder 4 cables that goes out of the proto board: 5V, GND, pin ... and pin ...
 
 ### Lite kit
-
-
 
 
 
