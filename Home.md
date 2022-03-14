@@ -19,19 +19,28 @@ We provide instructions for two versions:
 * **Swalkit lite**: This kit was thought to be small and easy to build. It is ideal for users who only plan to build their kit without developping on it.
 
 ## Table of content
-- [Welcome to the Swalkit wiki!](#welcome-to-the-swalkit-wiki-)
+- [Welcome to the Swalkit wiki! This page will help you build and install your SWALKIT.](#welcome-to-the-swalkit-wiki--this-page-will-help-you-build-and-install-your-swalkit)
 - [The SWALKIT](#the-swalkit)
   * [General overview](#general-overview)
+    + [Swalkit versions](#swalkit-versions)
   * [Table of content](#table-of-content)
   * [Electronic design](#electronic-design)
+    + [Standard Kit](#standard-kit)
+      - [Build:](#build-)
+        * [Soldering tasks](#soldering-tasks)
+      - [Connections](#connections)
+    + [Lite kit](#lite-kit)
+        * [Soldering tasks](#soldering-tasks-1)
+      - [Assembly](#assembly)
   * [Mechanical design](#mechanical-design)
     + [Printing the 3D-objects](#printing-the-3d-objects)
-    + [Assembly](#assembly)
+    + [Assembly](#assembly-1)
   * [Haptic feedback design](#haptic-feedback-design)
     + [Loading the program to the M5Stacks](#loading-the-program-to-the-m5stacks)
   * [Android application](#android-application)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 ## Electronic design
 
@@ -153,60 +162,59 @@ Finally, put the master and slave in the central unit box OR in a phone armband 
 The system housings are 3D-printed with flexible fit so that they can be adapted to other walker model form factors.
 The mechanical designs are based on the measurements of a GEMINO walker. 
 3D printing models are provided to ensure quick and cost-effective reproduction of the housings by any 3D-printer.
+3D models are available [here](../tree/master/Installation/Mechanics).
 
 ### Printing the 3D-objects
+
 For the Smart Walker you will need to print the following parts:
-Sensor Case - Body (2 x mirrored)
-	Sensor Case - Top (2 x mirrored)
-Sensor Case – Support (2 x mirrored)
-	Motor Case (2 x mirrored) 
-	Motor Case Top
-For the wheelchair you will need to print the following parts:
-Sensor Case Big – Body	
-	Sensor Case Big – Top	
-Motor Case Big 1 (2 x mirrored) 
-Motor Case Big 2 (2 x mirrored) 
-	Motor Case Top
-	Tablet M5 (has to be mirrored for left-handers)
+* Motors:
+ + 1 left motor case
+ + 1 right motor case
+ + 2 motor caps
+* central unit:
+ + 1 Top
+ + 1 Bottom
+* sensor cases:
+ + 1 bottom left
+ + 1 bottom right
+ + 1 left support
+ + 1 right support
+ + 1 left top
+ + 1 right top
 
 ### Assembly
-The sensors have to be positioned in the sensor cases and fixed with M2 screws. Then the sensors are going to be connected with the I2C Hub following the scheme:
+The sensors have to be positioned in the sensor cases and fixed with M2 screws.
+Connections are explained in the electronic design section. 
+Once everything is properly connected, the lid can be screwed to the bottom to close the case.
 
-Note, that for the walker you will have to change the address of one of the hubs by soldering the following connection:
-
-Then the lid can be screwed to the bottom to close the case.
 The motors will be glued inside their cases, then the cases can be screwed to the walker.
 
-For the wheelchair the tablet will be screwed to the armrest (on the left for right-handers and on the right for left-handers). The M5Stack can be glued to the tablet. If you wish to install the LED strip as well cut it to a length of 5 LEDs and glue them on the curve of the tablet. The gab on the inner side of the tablet is meant for the H-Bridge.
-
-Next you will have to connect everything with cables.
-
+The sensors suport can be glued to the walker, you can also use additionnal zip ties.
+Finally, the sensor boxes can be glued on the supports. The second sensor should face the frontal direction.
 
 ## Haptic feedback design
-We chose haptic feedback over the use of audio feedback as it requires less cognitive load \cite{kerdegari2016head}\cite{martinez2014cognitive}. In fact, audio feedback is not a sustainable form of feedback as it is not applicable in a noisy environment and it can overload the cognitive capacities because the user has to distinguish the sound feedback of the device and the other sounds (solicitations from other people, ambient sound, etc).
-We used Linear Resonant Actuator (LRA) from foster to generate haptic feedback.
+We chose haptic feedback over the use of audio feedback as it requires less cognitive load.
+In fact, audio feedback is not a sustainable form of feedback as it is not applicable in a noisy environment and it can overload the cognitive capacities because the user has to distinguish the sound feedback of the device and the other sounds (solicitations from other people, ambient sound, etc).
+We used Linear Resonant Actuator (LRA) from foster to generate haptic feedback. However, fell free to try other motor such as vibrating motors for gaming.
 Frequencies and patterns can be configured thanks to an Android smartphone application. We continued the user-centered approach throughout the design process by regularly testing successive prototypes with end-users. 
 
-The M5Stack Core code has two main tasks: reading and interpreting the sensor values to provide the feedback and enabling a Bluetooth connection with the App to modify the system settings. The sensor values are constantly read by the system.% and stored in a vector.
+The M5Stack Core code has two main tasks: reading and interpreting the sensor values to provide the feedback and enabling a Bluetooth connection with the App to modify the system settings. The sensor values are constantly read by the system.
 Based on these values and given thresholds saved on an SD-card, feedback is provided in the form of different vibration frequencies and pulsing. Four critical distance thresholds are stored in each profile: far, near and danger on each side as well as a critical threshold for frontal danger. Once the sensor measurements fall below one of these critical values the corresponding frequency and pulse length are activated indicating the rough distance and direction on the obstacle. In the case of a frontal danger the frontal settings are prioritised to make both sides vibrate. In any other case the side closer to the obstacle vibrates.
 To keep a low power consumption, the accelerometer embedded in the M5stack Core is used to detect inactivity. In this case,  haptic feedback is switched off and the M5Stack Core enters deep sleep.
 
-[**Building instructions**](https://github.com/IH2A/Swalkit/wiki/Feedback)
 
-### Loading the program to the M5Stacks
+### Loading the program to the M5Stacks (a corriger)
 For loading a program to the M5Stacks you will need a corresponding program like the ESP Flash Tools from Espressif or Visual Studio Code. 
-The second option is only necessary if you want to change the code. You will find the ESP Flash Tools here: Tools | Espressif Systems. Download the Flash Download Tools. You will download a Zip file containing an exe-file: flash_download_tool_x where x is the version number. Double-click this file to execute it and install your program. A window will open. Select ESP32 as chipType and develop as workMode. With the “…”-button you can choose the program you want to load on your M5Stack. Change the COM-Port according to your device…
+The second option is only necessary if you want to change the code. 
+You will find the ESP Flash Tools here: Tools | Espressif Systems. Download the Flash Download Tools. You will download a Zip file containing an exe-file: flash_download_tool_x where x is the version number. Double-click this file to execute it and install your program. A window will open. Select ESP32 as chipType and develop as workMode. With the “…”-button you can choose the program you want to load on your M5Stack. Change the COM-Port according to your device…
+
 To install Visual Studio Code go to https://code.visualstudio.com/download and chose the version according to your computer. Download and execute. Next you will need PlatformIO, you will find the download files here: PlatformIO IDE - Visual Studio Marketplace. Once set up you can open VSCode. Click on “File” and “open Folder…” to select the program folder for the M5Stack from your file system. Now you can plug in your M5Stack. In VSCode you will find a button that shows a flash and says “PlatformIO: Upload” when you hover over it. Click on it to program your device.
+
+
 ## Android application
 An intuitive and easy to use Android application allows the user to overview and change the settings of profiles saved on the M5Stack core. In the application several profiles can be stored to make switching to a new profile fast and easy. A table provides an overview over critical distance thresholds as well as their corresponding frequencies and pulses and allows to modify them. Additionally the application displays a diagram illustrating the current sensor values to simplify diagnoses in the case of malfunctioning. Three languages are available : English, French and German.
 
-[**Building instructions**](https://github.com/IH2A/Swalkit/wiki/App)
-
-
-
-To install the application on your device you will need the APK-file. Download the file in a folder on your device and try to open it. Click on install, the application will be available on the device. For some devices it might be necessary to allow the installation of APKs from unknown sources. If problems occur in this step please check that for your specific device.
-
-[Installation of app](Installation/App/README.md)
+To install the application on your device you will need the APK-file available [here](../tree/master/Installation/App). Download the file in a folder on your device and try to open it. Click on install, the application will be available on the device. For some devices it might be necessary to allow the installation of APKs from unknown sources. If problems occur in this step please check that for your specific device.
 
 Before the first connection you have to couple your devices:
 	- turn on Bluetooth on your device
@@ -217,7 +225,7 @@ For every connection to your M5 do the following:
 	- turn on Bluetooth on your M5Stack by pressing Button A
 - open the Application and choose your M5Stack from the device list, after a few seconds you should connect automatically
 Once connected you will start on the profile page showing you your current profile. If you already have profiles saved on your Android device you can simply change devices with the corresponding button
---bild
+
 By changing the name of the profile and hitting safe profile you will create a new profile that is going to be saved on your android device.
 Swipe to access the profile settings. You will find a table containing the following settings:
 Frequency: the vibration frequency for a critical distance value
