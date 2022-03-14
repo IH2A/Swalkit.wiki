@@ -62,10 +62,11 @@ To build your swalkit, you will need to purchase:
 * Two vibration motors [LMA]() and two wires cables that goes with it
 * 8 sensors [VL53L0X]() with grove connectors
 * 8 [short Grove cables]() and 2 [long Grove cables]()
-* 2 [I2C hubs]()
+* 2 [smart I2C hubs]()
 * Strong glue (super glue, epoxy...)
 * M3 screws and bolt
 * M5 screws
+* 1 basic I2C hub OR 1 M5stack commu board
 * (optionnal) on/off switch and a red led
 * (optionnal) Cable organiser
 
@@ -80,45 +81,78 @@ Also you will need some tools:
 In order to build a standard kit, you will need to solder some parts.
 
 First the two motors, if you purchased some without cables, require to be soldered with a 1-meter long cable.
-Then, get to the I2C hubs. If you look directly on the board, you can see that the I2C address can be selected by a smal soldering bit on the board.
+Then, get to the smart I2C hubs. If you look directly on the board, you can see that the I2C address can be selected by a smal soldering bit on the board.
 Solder the first bit on one of the two hubs so that thay have differents I2C addresses.
-Finally, get to the proto board. You solder 4 cables that goes out of the proto board: 5V, GND, pin ... and pin ...
+
+Finally, get to the proto board. You should solder 4 cables that goes out of the proto board: 5V, GND, pin ... and pin ... .
+
+Image proto board
+
+Finally, wait for end of assembly before soldering the cables (from the proto board and from the motors) on the audio amplifier.
+
+Image
+
+(optionnal) You can add an led and switch by modifying you USB-C cable. Cut it in half, insert on the (+) the switch and the led (+ appropriate resistor), and solder cables again. If you don't want/have a switch, the other way to turn off the system is to unplug the power bank.
+
+#### Connections
+
+Stack your proto board to your M5Stack. Also, stack your M5stack commu board (if you have one instead of the basic I2C hub).
+Assemble your M5Stack and amplifier in the central unit box (see mechanical design below) using screws and glue.
+Assemble your sensors in the sensor boxes (again see mechanical design below), along side the smart I2C hubs.
+If you have the commu board: Two grove cables goes out of the commu board toward the two sensor case. If you have a basic I2C hub, a short grove cable goes between the mstack and the basic hub, and then two cables goes toward the two sensor cases. In each case, you can connect the long grove c ables to the smart I2C hub of each box.
+Then, connect a small grove cable between the hub and the 4 sensors, for each box.
+
+Finally, connect the power bank to the M5stack using the USB-C cable. There should be enough place in the central unit box to store your power bank in it. We recommend you use velcro to fix it during usage, and for easy removal during charge.
+
 
 ### Lite kit
 
+To build the lite kit, you will need to purchase:
+* An M5atom + motor controller bundle. We will call it master.
+* An M5atom + sd card reader bundle. We will call it slave.
+* (optionnal) An M5atom with led matrix to replace the master M5atom (Led are used to display sensors info for debug purpose)
+* Powerbank (select 1 of the two suggestions)
+   + 2 powerbanks (recommended: 2000 mAh for slave, 10000 mAh for master, for several days without charging, [link to example]())
+   + 1 high capacity powerbank with 2 usb outputs (10000 mAh)
+* 2 USB-C cables for charging and Core programming (short ones should do it)
+* Two vibration motors [LMA]() and two wires cables
+* 8 sensors [VL53L0X]() with grove connectors
+* 8 [short Grove cables]() and 2 [long Grove cables]()
+* 2 [smart I2C hubs]()
+* Strong glue (super glue, epoxy...)
+* 1 basic I2C hub
+* (optionnal) Cable organiser
+* (optionnal) Phones armbands (instead of 3D printed central unit box)
 
+Also you will need some tools:
+* A computer (no particular requirements)
+* A 3D printer
+* A soldering station
+* Screwdivers
 
+##### Soldering tasks
 
+Get to the smart I2C hubs. If you look directly on the board, you can see that the I2C address can be selected by a smal soldering bit on the board.
+Solder the first bit on one of the two hubs so that thay have differents I2C addresses.
 
+#### Assembly
 
+Glue the slave to its powerbank. Plug its sd card in the dedicated module.
 
+Glue the master on its power bank. Connect the motors to the domino on the motor controller module. Glue the basic I2C hub to the master powerbank.
 
+Connect a short grove cable between the master and the basic I2C hub.
+Assemble your sensors in the sensor boxes (again see mechanical design below), along side the smart I2C hubs.
+In each box, you can connect 2 long grove cables from the basic I2C hub to the smart I2C hub of each box.
+Then, connect a small grove cable between the hub and the 4 sensors, for each box.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Finally, put the master and slave in the central unit box OR in a phone armband and fix it to your walker.
 
 ## Mechanical design
 
-
 The system housings are 3D-printed with flexible fit so that they can be adapted to other walker model form factors.
-The mechanical designs are based on the measurements of the walker. 3D printing models are provided to ensure quick and cost-effective reproduction of the housings by any 3D-printer.
+The mechanical designs are based on the measurements of a GEMINO walker. 
+3D printing models are provided to ensure quick and cost-effective reproduction of the housings by any 3D-printer.
 
 ### Printing the 3D-objects
 For the Smart Walker you will need to print the following parts:
@@ -134,8 +168,6 @@ Motor Case Big 1 (2 x mirrored)
 Motor Case Big 2 (2 x mirrored) 
 	Motor Case Top
 	Tablet M5 (has to be mirrored for left-handers)
-
-[**Building instructions**](https://github.com/IH2A/Swalkit/wiki/Mechanics)
 
 ### Assembly
 The sensors have to be positioned in the sensor cases and fixed with M2 screws. Then the sensors are going to be connected with the I2C Hub following the scheme:
