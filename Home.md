@@ -74,8 +74,8 @@ To build your swalkit, you will need to purchase:
 * 8 [short Grove cables]() and 2 [long Grove cables]()
 * 2 [smart I2C hubs]()
 * Strong glue (super glue, epoxy...)
-* M3 screws and bolt
-* M5 screws
+* M3 and M2 screws and bolt
+* M5 screws for M5stack
 * 1 basic I2C hub OR 1 M5stack commu board
 * (optionnal) on/off switch and a red led
 * (optionnal) Cable organiser
@@ -84,7 +84,7 @@ Also you will need some tools:
 * A computer (no particular requirements)
 * A 3D printer
 * A soldering station
-* Screwdivers
+* Screwdiver
 
 ##### Soldering tasks
 
@@ -92,7 +92,10 @@ In order to build a standard kit, you will need to solder some parts.
 
 First the two motors, if you purchased some without cables, require to be soldered with a 1-meter long cable.
 Then, get to the smart I2C hubs. If you look directly on the board, you can see that the I2C address can be selected by a smal soldering bit on the board.
-Solder the first bit on one of the two hubs so that thay have differents I2C addresses.
+Solder the first bits (A0 and A1) on the one of the two hubs that goes on the right so that thay have differents I2C addresses.
+
+
+<p align="center"> <img src="https://user-images.githubusercontent.com/100538879/158396947-d8efacd1-f917-4ef9-980c-280def52756b.jpg" alt="img1" height="400"/> 
 
 Finally, get to the proto board. You should solder 4 cables that goes out of the proto board: 5V, GND, pin ... and pin ... .
 
@@ -112,14 +115,17 @@ Assemble your sensors in the sensor boxes (again see mechanical design below), a
 If you have the commu board: Two grove cables goes out of the commu board toward the two sensor case. If you have a basic I2C hub, a short grove cable goes between the mstack and the basic hub, and then two cables goes toward the two sensor cases. In each case, you can connect the long grove c ables to the smart I2C hub of each box.
 Then, connect a small grove cable between the hub and the 4 sensors, for each box.
 
+<p align="center"> <img src="https://user-images.githubusercontent.com/100538879/158400182-8fecf1f1-94f8-4b1c-8215-f870560605ab.jpg" alt="img1" height="400"/> 
+<p align="center"> <img src="https://user-images.githubusercontent.com/100538879/158399697-08c1fc10-4785-4719-badf-0f2f6a9c3778.png" alt="connect" height="400"/>
+
+
 Finally, connect the power bank to the M5stack using the USB-C cable. There should be enough place in the central unit box to store your power bank in it. We recommend you use velcro to fix it during usage, and for easy removal during charge.
 
 
 ### Lite kit
 
 To build the lite kit, you will need to purchase:
-* An M5atom + motor controller bundle. We will call it master.
-* An M5atom + sd card reader bundle. We will call it slave.
+* An M5atom + motor controller bundle.
 * (optionnal) An M5atom with led matrix to replace the master M5atom (Led are used to display sensors info for debug purpose)
 * Powerbank (select 1 of the two suggestions)
    + 2 powerbanks (recommended: 2000 mAh for slave, 10000 mAh for master, for several days without charging, [link to example]())
@@ -130,6 +136,7 @@ To build the lite kit, you will need to purchase:
 * 8 [short Grove cables]() and 2 [long Grove cables]()
 * 2 [smart I2C hubs]()
 * Strong glue (super glue, epoxy...)
+* M3 and M2 screws and bolts
 * 1 basic I2C hub
 * (optionnal) Cable organiser
 * (optionnal) Phones armbands (instead of 3D printed central unit box)
@@ -142,21 +149,19 @@ Also you will need some tools:
 
 ##### Soldering tasks
 
-Get to the smart I2C hubs. If you look directly on the board, you can see that the I2C address can be selected by a smal soldering bit on the board.
-Solder the first bit on one of the two hubs so that thay have differents I2C addresses.
+(Similar to standard kit, without the proto board)
+First the two motors, if you purchased some without cables, require to be soldered with a 1-meter long cable.
+Then, get to the smart I2C hubs. If you look directly on the board, you can see that the I2C address can be selected by a smal soldering bit on the board.
+Solder the first bits (A0 and A1) on the one of the two hubs that goes on the right so that thay have differents I2C addresses.
 
 #### Assembly
 
-Glue the slave to its powerbank. Plug its sd card in the dedicated module.
-
-Glue the master on its power bank. Connect the motors to the domino on the motor controller module. Glue the basic I2C hub to the master powerbank.
-
-Connect a short grove cable between the master and the basic I2C hub.
+Connect the motors to the domino on the motor controller module. Connect a short grove cable between the M5atom and the basic I2C hub.
 Assemble your sensors in the sensor boxes (again see mechanical design below), along side the smart I2C hubs.
 In each box, you can connect 2 long grove cables from the basic I2C hub to the smart I2C hub of each box.
-Then, connect a small grove cable between the hub and the 4 sensors, for each box.
+Then, connect a small grove cable between the hub and the 4 sensors, for each box. (same as standard kit).
 
-Finally, put the master and slave in the central unit box OR in a phone armband and fix it to your walker.
+Finally, put the M5 atom, the i2c hub and the powerbanks in the central unit box OR in a phone armband and fix it to your walker.
 
 ## Mechanical design
 
@@ -183,17 +188,30 @@ For the Smart Walker you will need to print the following parts:
  + 1 left top
  + 1 right top
 
+![1647353668951](https://user-images.githubusercontent.com/100538879/158404847-d60e4cb2-277c-4f2b-8065-4e2ad73fefac.jpg)
+
 ### Assembly
 The sensors have to be positioned in the sensor cases and fixed with M2 screws.
 Connections are explained in the electronic design section. 
 Once everything is properly connected, the lid can be screwed to the bottom to close the case.
 
+![IMG_20220315_150731](https://user-images.githubusercontent.com/100538879/158404957-032978ae-8c16-4b47-b6ed-7f1bbf5252b5.jpg)
+
 The motors will be glued inside their cases, then the cases can be screwed to the walker.
 
+![IMG_20220315_150659](https://user-images.githubusercontent.com/100538879/158405085-b02cc547-043b-4e4f-adda-51c2e7638466.jpg)
+![IMG_20220315_150711](https://user-images.githubusercontent.com/100538879/158405089-6fcba86b-6bc6-4005-a61a-a09dbc90a2e9.jpg)
+
+
 The sensors suport can be glued to the walker, you can also use additionnal zip ties.
+![1647353668916](https://user-images.githubusercontent.com/100538879/158405127-925f78c5-8c94-402b-8e17-a0fb7030fa93.jpg)
+
 Finally, the sensor boxes can be glued on the supports. The second sensor should face the frontal direction.
 
+![IMG_20220315_150724](https://user-images.githubusercontent.com/100538879/158404953-f6c5ed97-290f-4102-9b4a-4a24b091e6be.jpg)
+
 ## Haptic feedback design
+
 We chose haptic feedback over the use of audio feedback as it requires less cognitive load.
 In fact, audio feedback is not a sustainable form of feedback as it is not applicable in a noisy environment and it can overload the cognitive capacities because the user has to distinguish the sound feedback of the device and the other sounds (solicitations from other people, ambient sound, etc).
 We used Linear Resonant Actuator (LRA) from foster to generate haptic feedback. However, fell free to try other motor such as vibrating motors for gaming.
@@ -204,13 +222,23 @@ Based on these values and given thresholds saved on an SD-card, feedback is prov
 To keep a low power consumption, the accelerometer embedded in the M5stack Core is used to detect inactivity. In this case,  haptic feedback is switched off and the M5Stack Core enters deep sleep.
 
 
-### Loading the program to the M5Stacks (a corriger)
-For loading a program to the M5Stacks you will need a corresponding program like the ESP Flash Tools from Espressif or Visual Studio Code. 
-The second option is only necessary if you want to change the code. 
-You will find the ESP Flash Tools here: Tools | Espressif Systems. Download the Flash Download Tools. You will download a Zip file containing an exe-file: flash_download_tool_x where x is the version number. Double-click this file to execute it and install your program. A window will open. Select ESP32 as chipType and develop as workMode. With the “…”-button you can choose the program you want to load on your M5Stack. Change the COM-Port according to your device…
+### Loading the program to the M5Stacks
 
-To install Visual Studio Code go to https://code.visualstudio.com/download and chose the version according to your computer. Download and execute. Next you will need PlatformIO, you will find the download files here: PlatformIO IDE - Visual Studio Marketplace. Once set up you can open VSCode. Click on “File” and “open Folder…” to select the program folder for the M5Stack from your file system. Now you can plug in your M5Stack. In VSCode you will find a button that shows a flash and says “PlatformIO: Upload” when you hover over it. Click on it to program your device.
+#### Using the installer
 
+You can use the installation tool in the Installation folder [here](../tree/master/Installation/M5Stack%20flash).
+Double-click on the executable file to execute it and install your program on the M5stack (or M5atom). 
+A window will open. Select ESP32 as chipType and develop as workMode. 
+
+With the “…”-button you can choose the program you want to load on your M5Stack. Change the COM-Port according to your device…
+
+Select the binary file by clicking on the 3 dots button on the first line. Write the address 0x0 on the right. Activate the file by clicking on the checklbox on the left.
+
+![Annotation 2022-03-15 114700](https://user-images.githubusercontent.com/100538879/158423928-a8062d9d-0a3e-41e8-85c9-66f8889a7d14.jpg)
+
+Click on "Start" to upload the program.
+
+If you are familiar with vscode and the vscode extension platformio, you can use the pio project in the developpement folder and upload your program through platformio.
 
 ## Android application
 An intuitive and easy to use Android application allows the user to overview and change the settings of profiles saved on the M5Stack core. In the application several profiles can be stored to make switching to a new profile fast and easy. A table provides an overview over critical distance thresholds as well as their corresponding frequencies and pulses and allows to modify them. Additionally the application displays a diagram illustrating the current sensor values to simplify diagnoses in the case of malfunctioning. Three languages are available : English, French and German.
@@ -220,11 +248,14 @@ To install the application on your device you will need the APK-file available [
 Before the first connection you have to couple your devices:
 	- turn on Bluetooth on your device
 	- press Button A on your M5Stack to start Bluetooth
+
 - Your Android device should find a Bluetooth device “Fauteuil IRISA”, chose it for connecting and wait for the coupling process to finish
 For every connection to your M5 do the following:
 	- turn on Bluetooth on your Android device
 	- turn on Bluetooth on your M5Stack by pressing Button A
+
 - open the Application and choose your M5Stack from the device list, after a few seconds you should connect automatically
+
 Once connected you will start on the profile page showing you your current profile. If you already have profiles saved on your Android device you can simply change devices with the corresponding button
 
 By changing the name of the profile and hitting safe profile you will create a new profile that is going to be saved on your android device.
