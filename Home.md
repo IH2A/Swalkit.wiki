@@ -208,7 +208,7 @@ Finally, the sensor boxes can be glued on the supports. The second sensor should
 
 We chose haptic feedback over the use of audio feedback as it requires less cognitive load.
 In fact, audio feedback is not a sustainable form of feedback as it is not applicable in a noisy environment and it can overload the cognitive capacities because the user has to distinguish the sound feedback of the device and the other sounds (solicitations from other people, ambient sound, etc).
-We used Linear Resonant Actuator (LRA) from foster to generate haptic feedback. However, fell free to try other motor such as vibrating motors for gaming.
+We used Linear Resonant Actuator (LRA) from foster to generate haptic feedback. However, fell free to try other motor such as vibrating motors for gaming controller. Such motors are less responssive, so you might have trouble with frequency and pattern différentiation.
 Frequencies and patterns can be configured thanks to an Android smartphone application. We continued the user-centered approach throughout the design process by regularly testing successive prototypes with end-users. 
 
 The M5Stack Core code has two main tasks: reading and interpreting the sensor values to provide the feedback and enabling a Bluetooth connection with the App to modify the system settings. The sensor values are constantly read by the system.
