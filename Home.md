@@ -26,20 +26,14 @@ We provide instructions for two versions:
   * [Table of content](#table-of-content)
   * [Electronic design](#electronic-design)
     + [Standard Kit](#standard-kit)
-      - [Build:](#build-)
-        * [Soldering tasks](#soldering-tasks)
-      - [Connections](#connections)
     + [Lite kit](#lite-kit)
-        * [Soldering tasks](#soldering-tasks-1)
-      - [Assembly](#assembly)
   * [Mechanical design](#mechanical-design)
     + [Printing the 3D-objects](#printing-the-3d-objects)
     + [Assembly](#assembly-1)
   * [Haptic feedback design](#haptic-feedback-design)
-    + [Loading the program to the M5Stacks (a corriger)](#loading-the-program-to-the-m5stacks--a-corriger-)
+    + [Loading the program to the M5Stacks](#loading-the-program-to-the-m5stacks)
   * [Android application](#android-application)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 
