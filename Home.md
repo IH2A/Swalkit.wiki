@@ -162,7 +162,7 @@ Finally, put the M5atom, the i2c hub and the powerbank in the central unit box O
 The system housings are 3D-printed with flexible fit so that they can be adapted to other walker model form factors.
 The mechanical designs are based on the measurements of a GEMINO walker. 
 3D printing models are provided to ensure quick and cost-effective reproduction of the housings by any 3D-printer.
-3D models are available [here](../tree/master/Installation/Mechanics).
+3D models are available [here](../tree/master/Installation/3D print).
 
 ### Printing the 3D-objects
 
