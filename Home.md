@@ -57,20 +57,20 @@ As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to c
 #### Build:
 
 To build your swalkit, you will need to purchase:
-* An [M5stack gray]() with an integrated inertial unit
-* An M5Stack [proto board]()
+* An [M5stack gray](https://www.gotronic.fr/art-kit-de-developpement-m5-gray-k002-27882.htm) with an integrated inertial unit
+* An M5Stack [proto board](https://www.gotronic.fr/art-module-de-prototypage-m001-27887.htm)
 * Prototyping cables
-* A high capacity powerbank (recommended: 10000 mAh for several days without charging, [link to example]())
+* A high capacity powerbank (recommended: 10000 mAh for several days without charging, [link to example](https://www.gotronic.fr/art-batterie-externe-usb-upbk10002bk-32824.htm))
 * A USB-C cable for charging and Core programming
-* An audio amplifier [GF1002]()
-* Two vibration motors [LMA]() and two wire cables that go with it
-* 8 sensors [VL53L0X]() with grove connectors
-* 8 [short Grove cables]() and 2 [long Grove cables]() (the sensors might come with cables but they do not have the right length)
-* 2 [smart I2C hubs]()
+* An audio amplifier [GF1002](https://www.amazon.fr/vs-elec-PAM8403-potentiom%C3%A8tre-amplificateur-num%C3%A9rique/dp/B07PMY9R9B)
+* Two vibration motors [LMA](https://www.foster-electric.com/products/vibration_actuator/) and two wire cables that go with it. Or [](https://www.cdiscount.com/jeux-pc-video-console/xbox-one/moteur-de-vibration-piece-de-rechange-pour-le-cont/f-1030201-mag0755365031755.html?idOffre=1771566349&cid=search_pla&cm_mmc=PLA!COR!!MP!14998030949!m312130142_pMAG0755365031755-1771566349_l9055381_tpla-438932949502_&gclid=CjwKCAjwlcaRBhBYEiwAK341jaSZADGtmtDQwTCBrzwd-OtNvVs3FEVTKp1Nu48vzUmzsETf6WRishoCD7kQAvD_BwE)
+* 8 sensors [VL53L0X](https://www.gotronic.fr/art-module-grove-time-of-flight-101020532-28252.htm) with grove connectors
+* 8 [short Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-5-cm-19055.htm) and 2 [long Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-50-cm-22297.htm) (the sensors might come with cables but they do not have the right length)
+* 2 [smart I2C hubs](https://www.gotronic.fr/art-hub-8-ports-i2c-grove-103020293-31770.htm)
 * Strong glue (super glue, epoxy...)
 * M3 and M2 screws and bolts
 * M5 screws for M5stack
-* 1 basic I2C hub OR 1 M5stack commu board
+* 1 [basic I2C hub](https://www.gotronic.fr/art-hub-4-ports-i2c-grove-103020006-19033.htm) OR 1 [M5stack commu board](https://www.gotronic.fr/art-module-can-et-rs485-m011-29233.htm) if you are using M5Stack (standard kit)
 * (optionnal) on/off switch and a red led
 * (optionnal) Cable organiser
 
