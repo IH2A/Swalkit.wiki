@@ -70,7 +70,7 @@ To build your swalkit, you will need to purchase:
 * Strong glue (super glue, epoxy...)
 * M3 and M2 screws and bolts
 * M5 screws for M5stack
-* 1 [basic I2C hub](https://www.gotronic.fr/art-hub-4-ports-i2c-grove-103020006-19033.htm) OR 1 [M5stack commu board](https://www.gotronic.fr/art-module-can-et-rs485-m011-29233.htm) if you are using M5Stack (standard kit)
+* 1 [basic I2C hub](https://www.gotronic.fr/art-hub-4-ports-i2c-grove-103020006-19033.htm) OR 1 [M5stack commu board](https://www.gotronic.fr/art-module-can-et-rs485-m011-29233.htm).
 * (optionnal) on/off switch and a red led
 * (optionnal) Cable organiser
 
@@ -117,19 +117,21 @@ Finally, connect the power bank to the M5stack using the USB-C cable. There shou
 ### Lite kit
 
 To build the lite kit, you will need to purchase:
-* An M5atom + motor controller bundle.
-* (optionnal) An M5atom with led matrix to replace the master M5atom (LEDs are used to display sensor info for debug purpose)
+* A [M5atom + motor controller bundle](https://www.gotronic.fr/art-kit-atom-rs485-k045-32911.htm).
+* [An M5atom with led matrix](https://www.gotronic.fr/art-module-atom-matrix-c008-b-32197.htm) as it embed a IMU and gives feedback for configuration.
+  + there is a possibility to use an external IMU and keep the standard M5atome that goes in the motor bundle (not supported in the code yet).
 * Powerbank (select 1 of the two suggestions)
-   + 1 Powerbank (for the M5atom) and a rechargable battery pack (for the motors)
-   + 1 intelligent powerbank (link)
-* 1 USB-C cable for Core programming and charging (short one should do it)
-* Two vibration motors [LMA]() and two wires cables
-* 8 sensors [VL53L0X]() with grove connectors
-* 8 [short Grove cables]() and 2 [long Grove cables]()
-* 2 [smart I2C hubs]()
+   + 1 small Powerbank (for the M5atom) and a rechargable battery pack (for the motors)
+   + 1 [smart powerbank (power delivery)](https://fr.rs-online.com/web/p/batteries-externes/2019782) with [PD enable module](https://www.conrad.fr/p/joy-it-com-zy12pdn-st-convertisseur-1-pcs-2475889)
+* A USB-C cable for charging and Core programming
+* An audio amplifier [GF1002](https://www.amazon.fr/vs-elec-PAM8403-potentiom%C3%A8tre-amplificateur-num%C3%A9rique/dp/B07PMY9R9B)
+* Two vibration motors [LMA](https://www.foster-electric.com/products/vibration_actuator/) and two wire cables that go with it, or [ramble motors](https://www.cdiscount.com/jeux-pc-video-console/xbox-one/moteur-de-vibration-piece-de-rechange-pour-le-cont/f-1030201-mag0755365031755.html?idOffre=1771566349&cid=search_pla&cm_mmc=PLA!COR!!MP!14998030949!m312130142_pMAG0755365031755-1771566349_l9055381_tpla-438932949502_&gclid=CjwKCAjwlcaRBhBYEiwAK341jaSZADGtmtDQwTCBrzwd-OtNvVs3FEVTKp1Nu48vzUmzsETf6WRishoCD7kQAvD_BwE), however, they might be tricky to configure as they are not very responssive, in particular when using pulses patterns.
+* 8 sensors [VL53L0X](https://www.gotronic.fr/art-module-grove-time-of-flight-101020532-28252.htm) with grove connectors
+* 8 [short Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-5-cm-19055.htm) and 2 [long Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-50-cm-22297.htm) (the sensors might come with cables but they do not have the right length)
+* 2 [smart I2C hubs](https://www.gotronic.fr/art-hub-8-ports-i2c-grove-103020293-31770.htm)
 * Strong glue (super glue, epoxy...)
 * M3 and M2 screws and bolts
-* 1 basic I2C hub
+* 1 [basic I2C hub](https://www.gotronic.fr/art-hub-4-ports-i2c-grove-103020006-19033.htm)
 * (optionnal) Cable organiser
 * (optionnal) Phones armband (instead of 3D printed central unit box)
 
