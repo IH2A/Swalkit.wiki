@@ -58,6 +58,7 @@ As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to c
 
 To build your swalkit, you will need to purchase:
 * An [M5stack gray](https://www.gotronic.fr/art-kit-de-developpement-m5-gray-k002-27882.htm) with an integrated inertial unit
+* A micro SD card (1go)
 * An M5Stack [proto board](https://www.gotronic.fr/art-module-de-prototypage-m001-27887.htm)
 * Prototyping cables
 * A high capacity powerbank (recommended: 10000 mAh for several days without charging, [link to example](https://www.gotronic.fr/art-batterie-externe-usb-upbk10002bk-32824.htm))
