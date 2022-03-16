@@ -9,7 +9,7 @@ The design of the SWALKIT consists of three different parts: electronic design, 
 
 The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fablabs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. 
 
-For a standard installation, all the software components are provided on the [repository](../../tree/master/Installation). 
+For a standard installation, all the software components are provided on the [repository](../tree/master/Installation). 
 
 This wiki should help you build your own SWALKIT. You can also contribute to the project [here](https://github.com/IH2A/Swalkit/wiki/Developpers).
 
