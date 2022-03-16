@@ -255,9 +255,11 @@ Swipe to access the profile settings. You will find a table containing the follo
 * Frequency: the vibration frequency for a critical distance value
 * Pulse: the pulse length for a critical distance value
 * Distance: the critical distance values
+
 These settings can be changed for 4 danger levels:
 * Front: an obstacle is detected on front of the walker/ right behind the wheelchair. It is recommended to set this value higher than the others to detect frontal obstacles earlier.
 * Danger; Near; Far: Three distance levels for lateral obstacles.
+
 For all cases vibration and pulses can be turned off.
 The M5Stack can hold two profiles at once. To change between the profiles you have to press Button C. You can change the profile every time, also when connected to your Android device to change the second profile respectively. The M5atom does not provide this functionality.
 If you swipe further you will have an overview of the current sensor data. This diagram can help to find malfunctioning sensors.
