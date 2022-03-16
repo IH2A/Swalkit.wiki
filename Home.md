@@ -9,7 +9,7 @@ The design of the SWALKIT consists of three different parts: electronic design, 
 
 The proposed solution is easy to reproduce and can be implemented by any person with minimal technical knowledge, or with the help of structures such as fablabs. Indeed, all the components of the proposed SWALKIT can be interconnected with Grove® cables and prototyping cables. The Android SWALKIT app can be used to tune the system settings. 
 
-For a standard installation, all the software components are provided on the [repository](../tree/master/Installation). 
+For a standard installation, all the software components are provided on the [repository](../../tree/master/Installation). 
 
 This wiki should help you build your own SWALKIT. You can also contribute to the project [here](https://github.com/IH2A/Swalkit/wiki/Developpers).
 
@@ -236,23 +236,22 @@ If you are familiar with vscode and the vscode extension platformio, you can use
 An intuitive and easy to use Android application allows the user to overview and change the settings of profiles saved on the M5Stack core. In the application several profiles can be stored to make switching to a new profile fast and easy. A table provides an overview over critical distance thresholds as well as their corresponding frequencies and pulses and allows to modify them. Additionally the application displays a diagram illustrating the current sensor values to simplify diagnostics in the case of malfunctioning. Three languages are available : English, French and German.
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/100538879/158563967-85939360-8a97-4de9-afbc-358f93a8b0bb.png" width="100" />
-  <img src="https://user-images.githubusercontent.com/100538879/158563972-ee6c13e9-8fd0-4255-a195-b057f94d6434.png" width="100" /> 
-  <img src="https://user-images.githubusercontent.com/100538879/158563973-f23d34f2-b4dd-41b2-8a14-72410c71b063.png" width="100" />
+  <img src="https://user-images.githubusercontent.com/100538879/158563967-85939360-8a97-4de9-afbc-358f93a8b0bb.png" height="700" />
+  <img src="https://user-images.githubusercontent.com/100538879/158563972-ee6c13e9-8fd0-4255-a195-b057f94d6434.png" height="700" /> 
+  <img src="https://user-images.githubusercontent.com/100538879/158563973-f23d34f2-b4dd-41b2-8a14-72410c71b063.png" height="700" />
 </p>
 
 To install the application on your device you will need the APK-file available [here](../tree/master/Installation/App). Download the file in a folder on your device and try to open it. Click on install, the application will be available on the device. For some devices it might be necessary to allow the installation of APKs from unknown sources. If problems occur in this step please check that for your specific device.
 
 Before the first connection you have to couple your devices:
-	* turn on Bluetooth on your device
-	* press Button A on your M5Stack to start Bluetooth
+* turn on Bluetooth on your device
+* press Button A on your M5Stack to start Bluetooth
 
 Your Android device should find a Bluetooth device “Fauteuil IRISA”, chose it for connecting and wait for the coupling process to finish
 For every connection to your M5 do the following:
-	* turn on Bluetooth on your Android device
-	* turn on Bluetooth on your M5Stack by pressing Button A. Sometimes the buttons might not react correctly. You will know you entered Bluetooth 		mode when a blue B appears on the screen
-
-	* open the Application and choose your M5Stack from the device list, after a few seconds you should connect automatically
+* turn on Bluetooth on your Android device
+* turn on Bluetooth on your M5Stack by pressing Button A. Sometimes the buttons might not react correctly. You will know you entered Bluetooth mode when a blue B appears on the screen
+* open the Application and choose your M5Stack from the device list, after a few seconds you should connect automatically
 
 Once connected you will start on the profile page showing you your current profile. If you already have profiles saved on your Android device you can simply change devices with the corresponding button
 
