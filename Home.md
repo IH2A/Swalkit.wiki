@@ -58,13 +58,12 @@ As such, a GF1002 Audio Amplifier Module was chosen since it is small, easy to c
 
 To build your swalkit, you will need to purchase:
 * An [M5stack gray](https://www.gotronic.fr/art-kit-de-developpement-m5-gray-k002-27882.htm) with an integrated inertial unit
-* A micro SD card (1go)
 * An M5Stack [proto board](https://www.gotronic.fr/art-module-de-prototypage-m001-27887.htm)
 * Prototyping cables
 * A high capacity powerbank (recommended: 10000 mAh for several days without charging, [link to example](https://www.gotronic.fr/art-batterie-externe-usb-upbk10002bk-32824.htm))
 * A USB-C cable for charging and Core programming
 * An audio amplifier [GF1002](https://www.amazon.fr/vs-elec-PAM8403-potentiom%C3%A8tre-amplificateur-num%C3%A9rique/dp/B07PMY9R9B)
-* Two vibration motors [LMA](https://www.foster-electric.com/products/vibration_actuator/) and two wire cables that go with it, or [ramble motors](https://www.cdiscount.com/jeux-pc-video-console/xbox-one/moteur-de-vibration-piece-de-rechange-pour-le-cont/f-1030201-mag0755365031755.html?idOffre=1771566349&cid=search_pla&cm_mmc=PLA!COR!!MP!14998030949!m312130142_pMAG0755365031755-1771566349_l9055381_tpla-438932949502_&gclid=CjwKCAjwlcaRBhBYEiwAK341jaSZADGtmtDQwTCBrzwd-OtNvVs3FEVTKp1Nu48vzUmzsETf6WRishoCD7kQAvD_BwE), however, they might be tricky to configure as they are not very responssive, in particular when using pulses patterns.
+* Two vibration motors [LMA](https://www.foster-electric.com/products/vibration_actuator/) and two wire cables that go with it, or [LMA](https://www.digikey.fr/fr/products/detail/vybronics-inc/VG2230001H/16719289).
 * 8 sensors [VL53L0X](https://www.gotronic.fr/art-module-grove-time-of-flight-101020532-28252.htm) with grove connectors
 * 8 [short Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-5-cm-19055.htm) and 2 [long Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-50-cm-22297.htm) (the sensors might come with cables but they do not have the right length)
 * 2 [smart I2C hubs](https://www.gotronic.fr/art-hub-8-ports-i2c-grove-103020293-31770.htm)
@@ -126,7 +125,7 @@ To build the lite kit, you will need to purchase:
    + 1 [smart powerbank (power delivery)](https://fr.rs-online.com/web/p/batteries-externes/2019782) with [PD enable module](https://www.conrad.fr/p/joy-it-com-zy12pdn-st-convertisseur-1-pcs-2475889)
 * A USB-C cable for charging and Core programming
 * An audio amplifier [GF1002](https://www.amazon.fr/vs-elec-PAM8403-potentiom%C3%A8tre-amplificateur-num%C3%A9rique/dp/B07PMY9R9B)
-* Two vibration motors [LMA](https://www.foster-electric.com/products/vibration_actuator/) and two wire cables that go with it, or [ramble motors](https://www.cdiscount.com/jeux-pc-video-console/xbox-one/moteur-de-vibration-piece-de-rechange-pour-le-cont/f-1030201-mag0755365031755.html?idOffre=1771566349&cid=search_pla&cm_mmc=PLA!COR!!MP!14998030949!m312130142_pMAG0755365031755-1771566349_l9055381_tpla-438932949502_&gclid=CjwKCAjwlcaRBhBYEiwAK341jaSZADGtmtDQwTCBrzwd-OtNvVs3FEVTKp1Nu48vzUmzsETf6WRishoCD7kQAvD_BwE), however, they might be tricky to configure as they are not very responssive, in particular when using pulses patterns.
+* Two vibration motors [LMA](https://www.foster-electric.com/products/vibration_actuator/) and two wire cables that go with it, or [LMA](https://www.digikey.fr/fr/products/detail/vybronics-inc/VG2230001H/16719289).
 * 8 sensors [VL53L0X](https://www.gotronic.fr/art-module-grove-time-of-flight-101020532-28252.htm) with grove connectors
 * 8 [short Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-5-cm-19055.htm) and 2 [long Grove cables](https://www.gotronic.fr/art-lot-de-5-cables-grove-50-cm-22297.htm) (the sensors might come with cables but they do not have the right length)
 * 2 [smart I2C hubs](https://www.gotronic.fr/art-hub-8-ports-i2c-grove-103020293-31770.htm)
